@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
 Setup script for LangChain Agent with Ollama.
 """
@@ -17,7 +17,7 @@ setup(
     name="langchain-ollama-agent",
     version="1.0.0",
     author="daniellopez882",
-    author_email="daniellopezorta39@gmail.com",
+    author_email="taha.coder.work@gmail.com",
     description="Modular LangChain-based AI agent with Ollama integration",
     long_description=long_description,
     long_description_content_type="text/markdown",
